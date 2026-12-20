@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dashboard - Pokémon & Counter
+
+A dashboard application built with **Next.js 16**, focused on learning and applying modern React and Next.js features, state management, data fetching, and static rendering.
+
+## Features
+
+### Pokémon Dashboard
+- Fetching Pokémon data from the [PokéAPI](https://pokeapi.co/).
+- Pokémon listing and individual detail pages.
+- Dynamic routes using the App Router.
+- Static generation with `generateStaticParams`.
+- Dynamic metadata with `generateMetadata`.
+- Data caching and revalidation.
+- Server and Client Components.
+- Loading and not-found handling.
+
+### Favorites
+- Favorite Pokémon management using **Redux Toolkit**.
+- Global state management with React-Redux.
+- Favorites persistence using `localStorage`.
+- Custom Redux middleware to synchronize state changes with localStorage.
+- Initial state restoration through React `useEffect`.
+
+### Counter
+- Counter functionality with Redux Toolkit.
+- Global state shared across components.
+
+## Technologies
+
+- Next.js 16
+- React
+- TypeScript
+- Redux Toolkit
+- React-Redux
+- Tailwind CSS
+- PokéAPI
+- pnpm
 
 ## Getting Started
 
-First, run the development server:
+### Requirements
+- Node.js
+- pnpm
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/dennis-salas/dashboard.git
+cd dashboard
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install dependencies:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Run the development server:
 
-## Learn More
+```bash
+pnpm dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Production Build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To generate the production build:
 
-## Deploy on Vercel
+```bash
+pnpm build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## What I Learned
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project helped me strengthen my understanding of:
+
+- Next.js App Router architecture.
+- Server Components and Client Components.
+- Static Site Generation (SSG) and Partial Prerendering.
+- Data fetching, caching, and revalidation.
+- Dynamic routing and metadata generation.
+- Redux Toolkit architecture and middleware.
+- State persistence with localStorage.
+- TypeScript integration in a Next.js application.
+
+## Acknowledgments
+
+This project was developed as part of my ongoing Next.js learning journey, following the course by Fernando Herrera.
+
+
