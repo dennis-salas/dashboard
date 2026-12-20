@@ -17,9 +17,7 @@ export const SimpleWidget = ({title, subTitle, label, icon, href}: Props) => {
         </div>
         <div className="my-3">
           <div className="flex flex-row items-center justify-center space-x-1 ">
-            <div id="icon">
-              {icon}
-            </div>
+            <div id="icon">{icon}</div>
             <div id="temp" className="text-center">
               <h4 className="text-4xl">{title}</h4>
               <p className="text-xs text-gray-500">{subTitle}</p>
@@ -28,10 +26,13 @@ export const SimpleWidget = ({title, subTitle, label, icon, href}: Props) => {
         </div>
 
         <div className="w-full place-items-end text-right border-t-2 border-gray-100 mt-2">
-            <Link href={href} className="text-indigo-600 text-xs font-medium">Más</Link>
+          {href && (
+            <Link href={href} className="text-indigo-600 text-xs font-medium">
+              Más
+            </Link>
+          )}
         </div>
-        
       </div>
     </div>
-  )
+  );
 }
